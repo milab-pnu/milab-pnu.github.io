@@ -10,5 +10,17 @@
     "repo": "https://github.com/milab-pnu/2026f-applied-data-science.git",
     "ref": "main",
     "localPath": "2026-02/2026f-applied-data-science"
+  },
+  {
+    "slug": "2027s-generative-artificial-intelligence",
+    "repo": "https://github.com/milab-pnu/2027s-generative-artificial-intelligence.git",
+    "ref": "main",
+    "localPath": "2027-01/2027s-generative-artificial-intelligence"
+  },
+  {
+    "slug": "2027s-vision-based-deep-learning",
+    "repo": "https://github.com/milab-pnu/2027s-vision-based-deep-learning.git",
+    "ref": "main",
+    "localPath": "2027-01/2027s-vision-based-deep-learning"
   }
 ]
